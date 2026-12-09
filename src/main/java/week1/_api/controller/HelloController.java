@@ -27,7 +27,7 @@ public class HelloController {
         courseInfo.put("week", 1);
         courseInfo.put("technology", "Spring Boot 4");
 
-        courseInfo.put("instructor", "Prof. Richard Krasso");
+        courseInfo.put("instructor", "Prof. Sasan Azizian");
         courseInfo.put("university", "Bellevue University");
 
 
